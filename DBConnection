@@ -1,0 +1,32 @@
+package morning;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+public class DBConnection {
+
+	public static void main(String[] args)  
+	{
+		try {
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+		
+		Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:xe", "kokilajana", "987654");
+		PreparedStatement ps=con.prepareStatement("insert into info values(?,?,?)");
+		ps.setInt(1, 48);
+		ps.setString(2, "Mano");
+		ps.setString(3, "manojana");
+		ps.executeUpdate();
+		System.out.println("Data stored...");
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+
+	}
+}
