@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<college>
+	<student>
+		<name>Kokila</name>
+		<course>CSE</course>
+	</student>
+	<student>
+		<name>Jana</name>
+		<course>ECE</course>
+	</student>
+
+</college>
